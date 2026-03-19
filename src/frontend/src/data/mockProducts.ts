@@ -1,0 +1,88 @@
+import type { DisplayProduct } from "../types/shop";
+
+export const MOCK_PRODUCTS: DisplayProduct[] = [
+  {
+    id: 1n,
+    name: "Wireless Headphones",
+    price: 299900n,
+    category: "Electronics",
+    rating: 4.5,
+    imageUrl: "https://picsum.photos/300/300?random=1",
+    stock: 50n,
+    description:
+      "Premium wireless headphones with active noise cancellation and 30hr battery life",
+  },
+  {
+    id: 2n,
+    name: "Running Shoes",
+    price: 189900n,
+    category: "Sports",
+    rating: 4.2,
+    imageUrl: "https://picsum.photos/300/300?random=2",
+    stock: 30n,
+    description:
+      "Lightweight running shoes with responsive cushioning for all terrains",
+  },
+  {
+    id: 3n,
+    name: "Smart Watch Pro",
+    price: 499900n,
+    category: "Electronics",
+    rating: 4.7,
+    imageUrl: "https://picsum.photos/300/300?random=3",
+    stock: 25n,
+    description:
+      "Advanced smartwatch with health monitoring, GPS and 7-day battery",
+  },
+  {
+    id: 4n,
+    name: "Cotton T-Shirt",
+    price: 59900n,
+    category: "Clothing",
+    rating: 4.0,
+    imageUrl: "https://picsum.photos/300/300?random=4",
+    stock: 100n,
+    description: "Comfortable 100% organic cotton t-shirt in multiple colors",
+  },
+  {
+    id: 5n,
+    name: "Coffee Maker",
+    price: 349900n,
+    category: "HomeKitchen",
+    rating: 4.4,
+    imageUrl: "https://picsum.photos/300/300?random=5",
+    stock: 20n,
+    description: "Automatic drip coffee maker with built-in grinder and timer",
+  },
+  {
+    id: 6n,
+    name: "Yoga Mat",
+    price: 99900n,
+    category: "Sports",
+    rating: 4.3,
+    imageUrl: "https://picsum.photos/300/300?random=6",
+    stock: 60n,
+    description: "Non-slip eco-friendly yoga mat with alignment lines",
+  },
+  {
+    id: 7n,
+    name: "Face Moisturizer SPF 30",
+    price: 79900n,
+    category: "Beauty",
+    rating: 4.6,
+    imageUrl: "https://picsum.photos/300/300?random=7",
+    stock: 80n,
+    description: "Lightweight daily moisturizer with SPF 30 protection",
+  },
+  {
+    id: 8n,
+    name: "Python Programming",
+    price: 69900n,
+    category: "Books",
+    rating: 4.8,
+    imageUrl: "https://picsum.photos/300/300?random=8",
+    stock: 45n,
+    description:
+      "Complete guide to Python programming from basics to advanced topics",
+  },
+];
